@@ -1,22 +1,22 @@
 {
   "mappings": [
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/en:/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/en/:/en/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/fr/:/fr/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/fr:/fr",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/es/:/es/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/es:/es",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/ja/:/ja/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/ja:/ja",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/de/:/de/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/de:/de",
-    "/content/696f3e84bf795426d5d1d8e7/configuration:/.helix/config.json",
-    "/content/696f3e84bf795426d5d1d8e7/metadata:/metadata.json",
-    "/content/696f3e84bf795426d5d1d8e7/redirects:/redirects.json",
-    "/content/696f3e84bf795426d5d1d8e7/placeholders:/placeholders.json"
+    "/content/kayengardeva/costco-renewal-wf/language-masters/en:/",
+    "/content/kayengardeva/costco-renewal-wf/language-masters/en/:/en/",
+    "/content/kayengardeva/costco-renewal-wf/language-masters/fr/:/fr/",
+    "/content/kayengardeva/costco-renewal-wf/language-masters/fr:/fr",
+    "/content/kayengardeva/costco-renewal-wf/language-masters/es/:/es/",
+    "/content/kayengardeva/costco-renewal-wf/language-masters/es:/es",
+    "/content/kayengardeva/costco-renewal-wf/language-masters/ja/:/ja/",
+    "/content/kayengardeva/costco-renewal-wf/language-masters/ja:/ja",
+    "/content/kayengardeva/costco-renewal-wf/language-masters/de/:/de/",
+    "/content/kayengardeva/costco-renewal-wf/language-masters/de:/de",
+    "/content/kayengardeva/costco-renewal-wf/configuration:/.helix/config.json",
+    "/content/kayengardeva/costco-renewal-wf/metadata:/metadata.json",
+    "/content/kayengardeva/costco-renewal-wf/redirects:/redirects.json",
+    "/content/kayengardeva/costco-renewal-wf/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/696f3e84bf795426d5d1d8e7/",
-    "/content/dam/696f3e84bf795426d5d1d8e7/"
+    "/content/kayengardeva/costco-renewal-wf/",
+    "/content/dam/kayengardeva/costco-renewal-wf/"
   ]
 }
